@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>My Student Profile</title>
+    </head>
+    <body>
+        <header id="top">
+            <h1>SAFALTA MAGAR</h1>
+            <p>I am an undergraduate computer engineering student.</p>
+        </header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <main>
+            <section id="about">
+                <h2>About Me</h2>
+                <img src="images/myphoto.jpg" alt="Photo of Safalta Magar" width="150">
+                <p>Hello! My name is Safalta Magar.
+                    I am a computer engineering student.
+                    I enjoy learning programming and developing new skills.
+                </p>
+                <p>
+                    Visit
+                    <a href="https://geeksforgeeks.org/" target="_blank" rel="noopener">
+                    geeksforgeeks                       
+                    </a>
+                 to learn more about HTML.   
+                </p>
+            </section>
+            <section id="education">
+                <h2>Education</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SEE</td>
+                            <td>Erudite Academy</td>
+                            <td>2022</td>
+                        </tr>
+                        <tr>
+                            <td>+2</td>
+                            <td>Little Angels College</td>
+                            <td>2024</td>
+                        </tr>
+                        <tr>
+                            <td>Bachelor</td>
+                            <td>Advanced College of Engineering</td>
+                            <td>2029</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="interests">
+                <h2>My Interests and Goals</h2>
+                <h3>My Hobbies</h3>
+                <ul>
+                    <li>Learning Programming</li>
+                    <li>Crocheting</li>
+                    <li>Reading Books</li>
+                    <li>Creating Paintings</li>
+                </ul>
+                <h3>My Goals This Semester</h3>
+                <ol>
+                    <li>Build my own portfolio website</li>
+                    <li>Learn Advanced Python properly</li>
+                    <li>Prepare well for examinations</li>
+                </ol>
+            </section>
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <form method="post">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+
+                    <label for="phone">Phone(10 digits):</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" minlength="10" required>
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+                        
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+                        
+                        <input type="radio" id="other" name="gender" value="Other">
+                        <label for="other">other</label>
+                        <br>
+                    </fieldset>
+
+                    <br>
+                    <label for="program">Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">--- Select ---</option>
+                        <option value="computer engineering">Computer Engineering</option>
+                        <option value="civil engineering">Civil Engineering</option>
+                        <option value="electrical engineering">Electrical Engineering</option>
+                    </select>
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Interests:</legend>
+                        <br>
+                        <input type="checkbox" id="programming" name="interests" value="programming">
+                        <label for="programming">Programming</label>
+                        
+                        <input type="checkbox" id="crocheting" name="interests" value="crocheting">
+                        <label for="crocheting">Crocheting</label>
+
+                        <input type="checkbox" id="animation" name="interests" value="animation">
+                        <label for="animation">Animation</label>
+                    </fieldset>
+
+                    <br>
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea id="message" name="message" rows="4" cols="60"></textarea>
+                    
+                    <br>
+                    <button type="submit">SEND</button>
+
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Safalta Magar. All rights reserved.</p>
+            <a href="#top">Back to top</a>
+        </footer>
+    </body>
+</html>
